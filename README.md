@@ -31,7 +31,7 @@ I'm a CSE (AI/ML) undergrad (Junior) from India <br><br>
 - 💞️ I’m looking to collaborate on Git <br>
 - 📫 Linkedin : <a href="https://www.linkedin.com/in/aryan-sharma-8a3198315/">Aryan Sharma</a> <br>
 - 😄 Pronouns : He/Him <br>
-- ⚡ Hobbies : I love Singing and going to the Gym
+- ⚡ Hobbies : I love Singing and playing badminton
 </p>
 
 ###
